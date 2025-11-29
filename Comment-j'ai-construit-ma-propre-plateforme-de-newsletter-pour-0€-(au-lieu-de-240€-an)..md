@@ -1,4 +1,6 @@
-<img width="3552" height="1184" alt="Gemini_Generated_Image_6jpbic6jpbic6jpb" src="https://github.com/user-attachments/assets/099e66e4-c610-4c7c-a5f4-8b877847801f" />
+
+<img width="751" height="423" alt="1763976119722" src="https://github.com/user-attachments/assets/184a2c87-84e0-45b2-8ad1-4352b6c1f588" />
+
 
 # Construire plutôt que subir : comment j’ai remplacé Ghost par une Smart Stack à 0 €
 
