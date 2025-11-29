@@ -1,5 +1,4 @@
-
-<img width="1280" height="720" alt="1763457838896" src="https://github.com/user-attachments/assets/7938beeb-25f7-4cb3-8650-33eda39d39ee" />
+<img width="1280" height="720" alt="1763457838896" src="https://github.com/user-attachments/assets/333299ab-fd33-4538-9093-f770829d4189" />
 
 Je m’en souviens parfaitement.
 
