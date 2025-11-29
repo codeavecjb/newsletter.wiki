@@ -14,13 +14,13 @@ Une évidence s'imposait : la solution de facilité s'appelait Ghost. C’est un
 
 - Payer le prix fort (environ 20 €/mois, soit 240 € par an) pour la version managée.  
 - Ou l’héberger soi-même, au prix d’une configuration complexe et d’une maintenance souvent pénible.
-<img width="1536" height="1024" alt="ChatGPT Image 24 nov  2025, 09_51_49" src="https://github.com/user-attachments/assets/eeb800a2-b044-4952-a5fa-7a9c96e2a0a4" />
+ 
 
 Mon objectif était clair : **un système 100 % fiable, sans surveillance quotidienne**.
 
 Je regardais mon VPS (5 €/mois pour toutes mes applications) et je me suis dit :  
 **On peut faire plus robuste, plus simple et moins cher.**
-<img width="1024" height="1024" alt="ChatGPT Image 24 nov  2025, 09_51_32" src="https://github.com/user-attachments/assets/6e1d481a-904d-4436-96a6-b29703dfdbfe" />
+ 
 ---
 
 # De la maintenance à l’automatisation
